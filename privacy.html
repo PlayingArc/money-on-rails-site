@@ -32,7 +32,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: September 25, 2026</p>
+    <p class="meta">Last updated: December 24, 2026</p>
 
     <p>This policy says what Money on Rails collects, why, who else handles it, how long we
     keep it, and how to get it deleted. We never sell your data, and we don't show ads.</p>
@@ -160,16 +160,21 @@
       <li><strong>YNAB</strong> is where your plan data comes from. We read only what your
       read-only permission allows.</li>
       <li><strong>OpenAI</strong> receives Category names, as described above.</li>
-      <li><strong>Google Cloud</strong> runs the app, holds the master encryption key that
-      protects your YNAB tokens, stores the app's secrets, and keeps the app's logs. It runs in
-      the United States.</li>
-      <li><strong>Neon</strong> hosts our database, which holds everything in the table
-      above. Neon runs it on Amazon Web Services in the United States.</li>
-      <li><strong>Cloudflare</strong> forwards email sent to privacy@moneyonrails.app to the
-      operator's inbox.</li>
+      <li><strong>Google Cloud</strong> holds the master encryption key that protects your
+      YNAB tokens, and a copy of the app's secrets, in the United States. It ran the app until
+      we moved it, and still has the app's logs from before the move.</li>
+      <li><strong>Neon</strong> hosted our database, in the United States, until we moved it.
+      We keep that last copy there for up to 30 days in case we have to move back, then delete
+      it.</li>
+      <li><strong>Cloudflare</strong> carries the traffic between your browser and the app. To
+      do that it decrypts each request and encrypts it again, so what you see in the app passes
+      through its network, and it sees your IP address. It also forwards email sent to
+      privacy@moneyonrails.app to the operator's inbox.</li>
       <li><strong>GitHub</strong> hosts this public website: the home page, the Terms and this
       policy. The app itself does not run on GitHub.</li>
     </ul>
+    <p>The app and its database run on the operator's own computer, at his home in Mexico, and
+    not at a hosting company. See "Where your data is," below.</p>
     <p>The operator is the only person with access to the database. He looks at your data
     only to fix a problem you reported, to look into abuse, or when the law requires it. We hand data to a government
     or court only when the law compels us to.</p>
@@ -209,8 +214,8 @@
       copy of the database could not use it to sign in as you or to use your invite.</li>
       <li>Our application logs use a fixed list of what may be recorded: IDs, status codes,
       times and counts. Amounts, payee names, Category names, email addresses and IP addresses
-      are not on the list, and the logging code drops anything that isn't. Google Cloud also
-      keeps its own standard record of each request to the app, such as the time, the page
+      are not on the list, and the logging code drops anything that isn't. Cloudflare
+      also keeps its own records of requests to the app, which can include the time, the page
       and the IP address the request came from.</li>
       <li>When YNAB tells us your access has been revoked or has expired, we delete our copy of
       your tokens right away. Your history stays until you delete your account.</li>
@@ -228,13 +233,12 @@
       <li>A few things are not part of your account, so deleting it does not remove them. An
       invite request you sent before joining follows its own schedule, described in "Asking for
       an invite." Our app logs identify you only by a random account ID, never by name, email
-      address or IP address, and Google Cloud deletes them, along with its own request records,
-      when its log retention period ends.</li>
+      address or IP address, and they are deleted automatically as newer logs replace them.</li>
       <li>A request can't be cancelled. Until the job runs, you can't sign in again. After it
       runs, signing in with YNAB would start a new account, which needs a new invite.</li>
-      <li>Our database host, Neon, keeps a short restore history of the database, never more
-      than 7 days. Deleted data can remain in our database host's restore history for up to 7
-      more days after the deletion job runs.</li>
+      <li>We back up the database every night, to the same computer and to a second one in the
+      operator's home, and keep each backup for about 7 days. Deleted data can remain in those
+      backups for up to 8 more days after the deletion job runs.</li>
       <li>OpenAI deletes its copy of any Category names we sent on its own schedule, up to 30
       days after we sent them.</li>
       <li><strong>We can't remove Money on Rails' access at YNAB for you.</strong> We delete our
@@ -261,10 +265,12 @@
       next time anyone uses the form.</td></tr>
       <tr><td>Category names held by OpenAI</td><td>Up to 30 days from when we sent them, then
       deleted by OpenAI.</td></tr>
-      <tr><td>Our database host's restore history (Neon)</td><td>Up to 7 days. Deleted data can
-      remain there for up to 7 more days.</td></tr>
-      <tr><td>App logs and Google Cloud's request records</td><td>Deleted automatically by Google
-      Cloud when its log retention period ends.</td></tr>
+      <tr><td>Our nightly database backups</td><td>About 7 days. Deleted data can remain
+      there for up to 8 more days.</td></tr>
+      <tr><td>The copy of the database from before we moved it (Neon)</td><td>Up to 30 days
+      after December 24, 2026.</td></tr>
+      <tr><td>App logs</td><td>Deleted automatically as newer logs replace them. Logs from
+      before the move are deleted by Google Cloud when its log retention period ends.</td></tr>
       <tr><td>Emails you send us</td><td>In the operator's mailbox until he deletes them. Ask and
       he will delete yours.</td></tr>
     </table>
@@ -311,8 +317,10 @@
     every user anyway.</p>
 
     <h2>Where your data is</h2>
-    <p>The operator runs Money on Rails from Mexico. The servers that store and process your data are in
-    the United States. If we start serving people outside the United States, we will update this
+    <p>The operator runs Money on Rails from Mexico. Since December 24, 2026,
+    the app and its database run on his own computer there. Before that they ran in the United
+    States. OpenAI, Google Cloud and Cloudflare, listed above, still process some data outside
+    Mexico. If we start serving people outside the United States, we will update this
     policy first.</p>
 
     <h2>Changes to this policy</h2>
