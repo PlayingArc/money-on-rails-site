@@ -1,4 +1,7 @@
-:HL["/demo/en/_next/static/chunks/1tia_y32dpbn0.css","style"]
-:HL["/demo/en/_next/static/chunks/30vgy4f4yudee.css","style"]
+:HL["/demo/en/_next/static/chunks/1ak600xe_x-kx.css","style"]
+:HL["/demo/en/_next/static/chunks/18tz_oejlywe2.css","style"]
 :HL["https://api.ynab.com/papi/works_with_ynab.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"(demo)","param":null,"prefetchHints":4160,"slots":{"children":{"name":"settings","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"HJH0YmC5rbnw8Olv3y6pl"}
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"settings","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(demo)","h":64,"c":"$Q2"}]]
+0:{"b":"cW7zj6MswpmvzzDGziCvH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
