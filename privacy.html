@@ -46,8 +46,8 @@
     <h2>The short version</h2>
     <ul>
       <li>We read your YNAB plan with read-only access. We never change anything in YNAB.</li>
-      <li>We keep your Categories, their monthly numbers and your income transactions. We don't
-      keep your spending transactions.</li>
+      <li>We keep your Categories, their monthly numbers, your accounts' month-end balances and
+      your income transactions. We don't keep your spending transactions.</li>
       <li>To sort your Categories, we send their names, and nothing else, to OpenAI. OpenAI keeps
       them for up to 30 days and does not train on them.</li>
       <li>You can delete your account at any time. It is usually gone within a day. A few
@@ -83,6 +83,20 @@
         <td>Each Category's monthly numbers: what you assigned, what you spent or received
         (activity), and what was available.</td>
         <td>To compute your Adherence Rating, Category Adherence and Plan Quality Rating.</td>
+      </tr>
+      <tr>
+        <td>Your YNAB accounts: each one's name, type, YNAB ID, whether it is in your plan's
+        budget and whether it is closed. For each month an account moved: its balance at the end
+        of the month, and that month's totals of transfers, starting balances and balance
+        corrections. We work these totals out from all your transactions when the app reads your
+        plan, and keep only the totals.</td>
+        <td>To show your net worth, what you owe on cards, and income and spending that only your
+        account balances show.</td>
+      </tr>
+      <tr>
+        <td>If you change a card payment the app worked out from your balance corrections: the
+        month and the amount you gave.</td>
+        <td>To count that money the way you said.</td>
       </tr>
       <tr>
         <td><strong>Income transactions only</strong>. For each one: date, amount, payee name,
@@ -127,9 +141,9 @@
       </tr>
     </table>
     <p>We ask YNAB for read-only access, the narrowest access YNAB offers. When the app reads
-    your plan, YNAB sends more than we keep, for example your spending transactions and your
-    accounts. The app uses that data only to pick out what is listed above and stores nothing
-    else.</p>
+    your plan, YNAB sends more than we keep, for example your spending
+    transactions. The app uses that data only to work out what is listed above and stores
+    nothing else.</p>
 
     <h2>How we use AI to sort your Categories</h2>
     <p>When you first connect your plan, and later when YNAB shows us Categories that haven't
@@ -249,8 +263,8 @@
     <h2>How long we keep data</h2>
     <table>
       <tr><th>Data</th><th>How long</th></tr>
-      <tr><td>Your account, synced plan data, income transactions, Income Sources, ratings,
-      Category sorting and its history</td><td>While you have an account. Deleted when you
+      <tr><td>Your account, synced plan data, account balances, income transactions, Income Sources, ratings,
+      card payment changes, Category sorting and its history</td><td>While you have an account. Deleted when you
       delete your account, as described above.</td></tr>
       <tr><td>Your YNAB tokens</td><td>While your connection works. Deleted as soon as YNAB
       reports the access revoked or expired, and always when you delete your account.</td></tr>
