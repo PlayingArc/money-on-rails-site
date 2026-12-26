@@ -2,4 +2,4 @@
 :HL["/demo/es/_next/static/chunks/0t_0u032r9yzh.css","style"]
 :HL["https://api.ynab.com/papi/works_with_ynab.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"iwTplyPLzhhloygvO3MwG","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"IkgTa3JxBK8geO8OGO6I8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
